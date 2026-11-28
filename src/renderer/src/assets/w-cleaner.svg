@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>W Cleaner</title>
+  <desc>Monograma blanco con un corte diagonal y un extremo verde menta sobre fondo violeta.</desc>
+  <path fill="#5136C9" d="M65 8 H191 C222.48 8 248 33.52 248 65 V191 C248 222.48 222.48 248 191 248 H65 C33.52 248 8 222.48 8 191 V65 C8 33.52 33.52 8 65 8 Z"/>
+  <path fill="#FCFAFF" d="M51 70 C43 70 37 78 40 86 L68 180 C70 189 77 194 85 194 C92 194 99 190 102 183 L126 131 L150 183 C153 190 160 194 167 194 C175 194 182 189 184 181 L198 135 L172 121 L162 155 L142 108 C139 102 133 98 126 98 C119 98 113 102 110 108 L89 155 L67 81 C65 74 60 70 54 70 Z"/>
+  <path fill="#A5F6CD" d="M176 109 L188 69 C191 60 200 56 208 59 C216 62 219 70 216 78 L202 123 Z"/>
+</svg>
